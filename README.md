@@ -1,6 +1,8 @@
 # Faddo Prep
 
-A private study site for Fardeen Shaikh's 16-week Big Tech AI/ML interview plan, from Monday, December 7, 2026 through Sunday, March 28, 2027.
+Fardeen Shaikh's 16-week Big Tech AI/ML interview plan, from Monday, December 7, 2026 through Sunday, March 28, 2027.
+
+Live site: https://shaikhfn.github.io/bigtech-prep-tracker/
 
 The whole plan lives in [`src/data/plan.json`](src/data/plan.json): all 112 days, track checklists, the Pella story bank, open-source repos, the mock schedule, the referral note, and the resource list. Nothing was summarized or dropped. Today is calculated in America/Chicago.
 
@@ -25,23 +27,11 @@ npm run preview
 
 `npm test` checks that all 112 days, the date range, and the hour totals are intact.
 
-## Deploy it as a public static site
+## Deploy
 
-The easiest way is [Netlify Drop](https://app.netlify.com/drop):
+The site is published with GitHub Pages from the `main` branch via `.github/workflows/deploy.yml`. A push to `main` builds the Vite app with base `/bigtech-prep-tracker/` and deploys it to https://shaikhfn.github.io/bigtech-prep-tracker/. `dist/404.html` is a copy of `index.html` so client-side routes still load on refresh.
 
-1. `npm run build`
-2. Drag the `dist` folder onto that page
-
-You get an HTTPS URL immediately. The included `dist/_redirects` file keeps day links working on refresh, and the service worker makes the site installable (Chrome or Edge: the install icon in the address bar; iPhone: Share → Add to Home Screen).
-
-Cloudflare Pages works the same way: build command `npm run build`, output directory `dist`.
-
-Or with Surge, which uses the `200.html` copy the build creates:
-
-```bash
-npm run build
-npx surge dist
-```
+The service worker makes the site installable (Chrome or Edge: the install icon in the address bar; iPhone: Share → Add to Home Screen).
 
 Progress does not sync by itself. Use **Export progress** on one device and **Import progress** on the other.
 

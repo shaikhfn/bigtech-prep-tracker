@@ -28,12 +28,13 @@ function copyFor(today: string): { title: string; body: string } {
 }
 
 export async function showNotification(title: string, body: string) {
+  const base = import.meta.env.BASE_URL;
   const options: NotificationOptions = {
     body,
-    icon: "/icons/icon-192.png",
-    badge: "/icons/icon-192.png",
+    icon: `${base}icons/icon-192.png`,
+    badge: `${base}icons/icon-192.png`,
     tag: "faddo-daily",
-    data: { url: "/" },
+    data: { url: base },
   };
   const registration = await navigator.serviceWorker?.getRegistration();
   if (registration) {
@@ -43,7 +44,7 @@ export async function showNotification(title: string, body: string) {
   const notification = new Notification(title, options);
   notification.onclick = () => {
     window.focus();
-    window.location.assign("/");
+    window.location.assign(import.meta.env.BASE_URL);
   };
 }
 

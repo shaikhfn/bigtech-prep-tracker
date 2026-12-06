@@ -1,6 +1,7 @@
 /* Faddo Prep service worker: network-first cache so the installed app opens offline, plus notification clicks. */
-const CACHE = "faddo-prep-v1";
-const SHELL = ["/", "/index.html", "/favicon.svg", "/manifest.webmanifest"];
+const BASE = "/bigtech-prep-tracker/";
+const CACHE = "faddo-prep-v2";
+const SHELL = [BASE, `${BASE}index.html`, `${BASE}favicon.svg`, `${BASE}manifest.webmanifest`];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -39,7 +40,7 @@ self.addEventListener("fetch", (event) => {
         const cached = await caches.match(request);
         if (cached) return cached;
         if (request.mode === "navigate") {
-          const shell = (await caches.match("/index.html")) || (await caches.match("/"));
+          const shell = (await caches.match(`${BASE}index.html`)) || (await caches.match(BASE));
           if (shell) return shell;
         }
         return new Response("Offline", { status: 503, headers: { "Content-Type": "text/plain" } });
@@ -58,7 +59,7 @@ self.addEventListener("notificationclick", (event) => {
           await client.focus();
           if ("navigate" in client) {
             try {
-              await client.navigate("/");
+              await client.navigate(BASE);
             } catch {
               /* Older browsers focus the window and leave the route alone. */
             }
@@ -66,7 +67,7 @@ self.addEventListener("notificationclick", (event) => {
           return;
         }
       }
-      await self.clients.openWindow("/");
+      await self.clients.openWindow(BASE);
     })(),
   );
 });

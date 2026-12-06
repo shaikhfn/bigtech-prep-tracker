@@ -1,0 +1,2804 @@
+{
+  "meta": {
+    "person": "Fardeen Shaikh",
+    "nickname": "Faddo",
+    "title": "Faddo's 16-week interview prep plan",
+    "summary": "Every day from Mon Dec 7, 2026 to Sun Mar 28, 2027: what to study, what to solve, and what to build, sized to 1.5 h on weekdays and 4 h on weekends, ending in mocks and the first application batches.",
+    "timezone": "America/Chicago",
+    "start": "2026-12-07",
+    "end": "2027-03-28",
+    "weekdayHours": 1.5,
+    "weekendHours": 4,
+    "sourceNote": "Extracted in full from the 16-week interview prep plan. Every day is present; nothing was summarized or dropped.",
+    "statusAsOf": "2026-12-06",
+    "statusNote": "Status as of Dec 6, 2026: no days done yet.",
+    "jobPlanReport": "https://cursor.com/canvas/store-046f0795-2221-4d30-8c9c-1c839b56d1cc/4b32bd41-24c8-4fe3-b838-8ff82d0041b2"
+  },
+  "guide": {
+    "calloutLead": "Rebuild first, then speed up.",
+    "calloutBody": "Weeks 1–4 are gentle and done without AI, so your confidence comes back with the basics. Weeks 5–10 cover the deep material. Week 11 is a buffer and starts mocks in mid-February. Weeks 12–14 are design and mocks, and weeks 15–16 send applications in mid-March, matching the job plan report.",
+    "rhythms": [
+      {
+        "title": "Weekly time",
+        "detail": "5 × 1.5 h weekdays plus 2 × 4 h weekends = 15.5 h. Christmas and New Year's weeks are lighter, and two whole days are off."
+      },
+      {
+        "title": "Weekday shape",
+        "detail": "10 min spaced-repetition warm-up (redo one problem from 3 or 7 days ago in your log), 50 min main topic, 30 min second topic."
+      },
+      {
+        "title": "Weekend shape",
+        "detail": "A deep block for DSA, ML or LLM work, a build block for open source or the portfolio, a story block, and the Sunday checkpoint."
+      },
+      {
+        "title": "Sunday checkpoint",
+        "detail": "30 min: count problems solved, note what felt hard, list what slipped, and move it into the next buffer slot."
+      }
+    ],
+    "noAi": [
+      "No Copilot, autocomplete or chat while practicing; plain editor only.",
+      "Say the approach out loud before typing, as in a real interview.",
+      "Write the code by hand first, then run it.",
+      "Stuck for 25 min: read a hint, not the solution. At 45 min: read it, close it, retype from memory.",
+      "Explain each new ML idea in 2 minutes without notes before marking the day done."
+    ],
+    "spacedRepetition": [
+      "Log every problem with its date and pattern in log.md.",
+      "Redo it from a blank file at +1, +3, +7 and +21 days.",
+      "If a redo takes over 20 min, reset its schedule.",
+      "SR tasks in the plan name the key ones; the daily warm-up covers the rest.",
+      "Buffer weeks 11 and 16 clear anything that slipped."
+    ],
+    "progressNote": "Bars show planned hours per track across the 16 weeks, with the hours done so far. DSA gets the most time because the coding round is your biggest gap.",
+    "repoNote": "All five were pushed to in the past week (checked Dec 6, 2026). At that check, python-sdk had 6 open good first issues, llama_index 14 and inspect_ai 10. FastMCP has no such label, and deepeval had none open, so browse their issue lists."
+  },
+  "repos": [
+    {
+      "label": "modelcontextprotocol/python-sdk (25k stars)",
+      "why": "The official MCP Python SDK; matches your marketplace work exactly.",
+      "start": "github.com/modelcontextprotocol/python-sdk/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22",
+      "href": "https://github.com/modelcontextprotocol/python-sdk",
+      "issues": "https://github.com/modelcontextprotocol/python-sdk/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"
+    },
+    {
+      "label": "PrefectHQ/fastmcp (29k stars)",
+      "why": "The most popular framework for building MCP servers; you can use it for the portfolio too.",
+      "start": "github.com/PrefectHQ/fastmcp/issues",
+      "href": "https://github.com/PrefectHQ/fastmcp",
+      "issues": "https://github.com/PrefectHQ/fastmcp/issues"
+    },
+    {
+      "label": "run-llama/llama_index (53k stars)",
+      "why": "Retrieval and indexing; ties to your custom indexer and has many good first issues.",
+      "start": "github.com/run-llama/llama_index/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22",
+      "href": "https://github.com/run-llama/llama_index",
+      "issues": "https://github.com/run-llama/llama_index/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"
+    },
+    {
+      "label": "UKGovernmentBEIS/inspect_ai (3k stars)",
+      "why": "The UK AI Security Institute's eval framework; builds your evals story.",
+      "start": "github.com/UKGovernmentBEIS/inspect_ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22",
+      "href": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "issues": "https://github.com/UKGovernmentBEIS/inspect_ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"
+    },
+    {
+      "label": "confident-ai/deepeval (20k stars)",
+      "why": "LLM eval framework with LLM-as-judge metrics; easy to add a metric or docs fix.",
+      "start": "github.com/confident-ai/deepeval/issues",
+      "href": "https://github.com/confident-ai/deepeval",
+      "issues": "https://github.com/confident-ai/deepeval/issues"
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Portfolio project: json-agent-index",
+      "detail": "An open-source MCP server that lets agents query huge JSON files, built on your public knowledge only, not Pella code."
+    },
+    {
+      "title": "Week 6: spec and streaming index",
+      "detail": "README spec; stream-parse a 1 GB public JSON dataset with ijson into a path index."
+    },
+    {
+      "title": "Week 8: hybrid search",
+      "detail": "BM25 plus embeddings over JSON paths and values; measure latency."
+    },
+    {
+      "title": "Week 9: MCP tools",
+      "detail": "search_paths, get_node and aggregate tools via FastMCP or the Python SDK; test with MCP Inspector."
+    },
+    {
+      "title": "Week 10: eval harness",
+      "detail": "50-question golden set, exact match plus LLM judge, your index vs naive chunk-and-embed RAG."
+    },
+    {
+      "title": "Weeks 11–13: write up and publish",
+      "detail": "Results table, blog post, LinkedIn feature. This becomes your agent-design talking point in interviews."
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "code": "S1",
+      "title": "Custom indexer over huge JSON",
+      "questions": "Most complex project; a technical decision you made",
+      "principles": "Invent and Simplify, Dive Deep"
+    },
+    {
+      "id": "s2",
+      "code": "S2",
+      "title": "MCP and tools marketplace for non-technical staff",
+      "questions": "Biggest impact; built something others use",
+      "principles": "Customer Obsession, Think Big"
+    },
+    {
+      "id": "s3",
+      "code": "S3",
+      "title": "An agent failure you caught and fixed",
+      "questions": "A mistake; a quality bar you held",
+      "principles": "Ownership, Insist on the Highest Standards"
+    },
+    {
+      "id": "s4",
+      "code": "S4",
+      "title": "Winning over non-technical teams",
+      "questions": "Influence without authority",
+      "principles": "Earn Trust"
+    },
+    {
+      "id": "s5",
+      "code": "S5",
+      "title": "A disagreement on approach",
+      "questions": "Conflict; pushing back",
+      "principles": "Have Backbone; Disagree and Commit"
+    },
+    {
+      "id": "s6",
+      "code": "S6",
+      "title": "Tight deadline with an unclear spec",
+      "questions": "Ambiguity; speed vs quality",
+      "principles": "Bias for Action, Deliver Results"
+    },
+    {
+      "id": "s7",
+      "code": "S7",
+      "title": "A data scientist project with measured impact",
+      "questions": "Data-driven decision",
+      "principles": "Are Right, A Lot; Deliver Results"
+    },
+    {
+      "id": "s8",
+      "code": "S8",
+      "title": "Intern to AI Engineer in about 18 months",
+      "questions": "Learning something fast",
+      "principles": "Learn and Be Curious"
+    },
+    {
+      "id": "s9",
+      "code": "S9",
+      "title": "TA work or mentoring a colleague",
+      "questions": "Helping others grow",
+      "principles": "Hire and Develop the Best"
+    },
+    {
+      "id": "s10",
+      "code": "S10",
+      "title": "Cutting LLM cost or picking the simpler design",
+      "questions": "Doing more with less",
+      "principles": "Frugality"
+    }
+  ],
+  "starTemplate": "STORY: S_ — title\nSituation (2 sentences): team, system, scale, why it mattered.\nTask: what YOU owned.\nAction (3–5 bullets, \"I\" not \"we\"): the decisions, trade-offs, what you tried that failed.\nResult: numbers (before → after), who used it, what changed after.\nSecond layer: what did you do beyond your job? What would you do differently?\nMaps to: [questions] · [Amazon LPs] · [Googleyness trait] · [Anthropic/OpenAI value]\nLength check: 2 minutes out loud.",
+  "metricPrompts": [
+    "Indexer: data size and record counts? Query latency before and after? Accuracy or answer-rate change? Cost per query?",
+    "Marketplace: how many tools and MCP servers, users, teams? Time to build a new agent before and after? Weekly usage?",
+    "Agents: what share of tasks succeed? Worst failure, and how you found it? Hours saved per week for users?",
+    "Data science work: which model, what metric moved, what business decision it changed, and dollar or time impact?",
+    "If you can't find a number, use a defensible estimate and say how you estimated it."
+  ],
+  "mocks": [
+    {
+      "id": "m1",
+      "number": 1,
+      "iso": "2027-02-20",
+      "label": "Sat Feb 20",
+      "type": "Coding",
+      "platform": "Pramp (free peer mocks)"
+    },
+    {
+      "id": "m2",
+      "number": 2,
+      "iso": "2027-02-21",
+      "label": "Sun Feb 21",
+      "type": "Behavioral, Amazon LPs",
+      "platform": "Friend or former classmate"
+    },
+    {
+      "id": "m3",
+      "number": 3,
+      "iso": "2027-02-27",
+      "label": "Sat Feb 27",
+      "type": "ML system design",
+      "platform": "Aced (formerly Exponent) peer mocks or interviewing.io"
+    },
+    {
+      "id": "m4",
+      "number": 4,
+      "iso": "2027-02-28",
+      "label": "Sun Feb 28",
+      "type": "Coding",
+      "platform": "Pramp"
+    },
+    {
+      "id": "m5",
+      "number": 5,
+      "iso": "2027-03-06",
+      "label": "Sat Mar 6",
+      "type": "System design",
+      "platform": "interviewing.io or Aced"
+    },
+    {
+      "id": "m6",
+      "number": 6,
+      "iso": "2027-03-06",
+      "label": "Sat Mar 6",
+      "type": "Behavioral, Googleyness and mission",
+      "platform": "Peer"
+    },
+    {
+      "id": "m7",
+      "number": 7,
+      "iso": "2027-03-13",
+      "label": "Sat Mar 13",
+      "type": "Coding with a FAANG interviewer",
+      "platform": "interviewing.io (paid)"
+    },
+    {
+      "id": "m8",
+      "number": 8,
+      "iso": "2027-03-13",
+      "label": "Sat Mar 13",
+      "type": "ML design",
+      "platform": "Peer"
+    },
+    {
+      "id": "m9",
+      "number": 9,
+      "iso": "2027-03-14",
+      "label": "Sun Mar 14",
+      "type": "Mini loop: coding and behavioral",
+      "platform": "Peer"
+    },
+    {
+      "id": "m10",
+      "number": 10,
+      "iso": "2027-03-20",
+      "label": "Sat Mar 20",
+      "type": "ML or LLM design",
+      "platform": "Aced or interviewing.io"
+    },
+    {
+      "id": "m11",
+      "number": 11,
+      "iso": "2027-03-20",
+      "label": "Sat Mar 20",
+      "type": "Coding",
+      "platform": "Peer"
+    },
+    {
+      "id": "m12",
+      "number": 12,
+      "iso": "2027-03-21",
+      "label": "Sun Mar 21",
+      "type": "Behavioral, recorded",
+      "platform": "Self-review"
+    },
+    {
+      "id": "m13",
+      "number": 13,
+      "iso": "2027-03-27",
+      "label": "Sat Mar 27",
+      "type": "Final full loop",
+      "platform": "Peer or interviewing.io"
+    }
+  ],
+  "referral": {
+    "template": "Hi [name] — I'm an AI Engineer at Pella (Iowa State MS in AI, [shared connection]). I build production agents over very large JSON data and co-built an internal MCP/tools marketplace used by [N] non-technical employees. I'm applying to [role, job ID] on [team] and think my agent and eval work fits well. Would you be open to referring me? Resume and a 3-line summary attached; happy to make it easy.",
+    "steps": [
+      {
+        "title": "Mar 7: referral map",
+        "detail": "2–3 people per target from Iowa State, VIT, Danske and your research lab."
+      },
+      {
+        "title": "Mar 8–9: 10 messages",
+        "detail": "Always name a specific job ID."
+      },
+      {
+        "title": "Mar 13: practice batch",
+        "detail": "4–6 companies you'd accept but rank lower."
+      },
+      {
+        "title": "Mar 15–20: batch 1",
+        "detail": "Google, Microsoft, Amazon, Anthropic, OpenAI, Meta, Databricks, NVIDIA, Apple, all inside one week so the loops overlap."
+      },
+      {
+        "title": "Mar 23: batch 2",
+        "detail": "Remaining targets. Raise the H-1B transfer on every first recruiter call."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "Job plan report (the earlier Page)",
+      "site": "Grok Bot",
+      "href": "https://cursor.com/canvas/store-046f0795-2221-4d30-8c9c-1c839b56d1cc/4b32bd41-24c8-4fe3-b838-8ff82d0041b2"
+    },
+    {
+      "title": "NeetCode practice (NeetCode 150)",
+      "site": "neetcode.io",
+      "href": "https://neetcode.io/practice"
+    },
+    {
+      "title": "NeetCode roadmap",
+      "site": "neetcode.io",
+      "href": "https://neetcode.io/roadmap"
+    },
+    {
+      "title": "Python tutorial",
+      "site": "docs.python.org",
+      "href": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "title": "ISLP: An Introduction to Statistical Learning",
+      "site": "statlearning.com",
+      "href": "https://www.statlearning.com"
+    },
+    {
+      "title": "StatQuest with Josh Starmer",
+      "site": "YouTube",
+      "href": "https://www.youtube.com/@statquest"
+    },
+    {
+      "title": "A Gentle Introduction to Machine Learning",
+      "site": "YouTube · StatQuest",
+      "href": "https://www.youtube.com/watch?v=Gv9_4yMHFhI"
+    },
+    {
+      "title": "Regularization Part 1: Ridge (L2)",
+      "site": "YouTube · StatQuest",
+      "href": "https://www.youtube.com/watch?v=Q81RR3yKn30"
+    },
+    {
+      "title": "Machine Learning Crash Course",
+      "site": "Google",
+      "href": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "title": "ML Interviews Book",
+      "site": "Chip Huyen",
+      "href": "https://huyenchip.com/ml-interviews-book/"
+    },
+    {
+      "title": "CS231n backprop notes",
+      "site": "Stanford",
+      "href": "https://cs231n.github.io/optimization-2/"
+    },
+    {
+      "title": "Dive into Deep Learning",
+      "site": "d2l.ai",
+      "href": "https://d2l.ai"
+    },
+    {
+      "title": "A Recipe for Training Neural Networks",
+      "site": "Andrej Karpathy",
+      "href": "https://karpathy.github.io/2019/04/25/recipe/"
+    },
+    {
+      "title": "Building micrograd",
+      "site": "YouTube · Karpathy",
+      "href": "https://www.youtube.com/watch?v=VMj-3S1tku0"
+    },
+    {
+      "title": "Building makemore",
+      "site": "YouTube · Karpathy",
+      "href": "https://www.youtube.com/watch?v=PaCmpygFfXo"
+    },
+    {
+      "title": "Let's build GPT",
+      "site": "YouTube · Karpathy",
+      "href": "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+    },
+    {
+      "title": "Let's build the GPT Tokenizer",
+      "site": "YouTube · Karpathy",
+      "href": "https://www.youtube.com/watch?v=zduSFxRajkE"
+    },
+    {
+      "title": "Intro to Large Language Models",
+      "site": "YouTube · Karpathy",
+      "href": "https://www.youtube.com/watch?v=zjkBMFhNj_g"
+    },
+    {
+      "title": "Neural Networks: Zero to Hero",
+      "site": "karpathy.ai",
+      "href": "https://karpathy.ai/zero-to-hero.html"
+    },
+    {
+      "title": "But what is a neural network? (ch 1)",
+      "site": "YouTube · 3Blue1Brown",
+      "href": "https://www.youtube.com/watch?v=aircAruvnKk"
+    },
+    {
+      "title": "Backpropagation, intuitively (ch 3)",
+      "site": "YouTube · 3Blue1Brown",
+      "href": "https://www.youtube.com/watch?v=Ilg3gGewQ5U"
+    },
+    {
+      "title": "Transformers (ch 5)",
+      "site": "YouTube · 3Blue1Brown",
+      "href": "https://www.youtube.com/watch?v=wjZofJX0v4M"
+    },
+    {
+      "title": "Attention in transformers (ch 6)",
+      "site": "YouTube · 3Blue1Brown",
+      "href": "https://www.youtube.com/watch?v=eMlx5fFNoYc"
+    },
+    {
+      "title": "The Illustrated Transformer",
+      "site": "Jay Alammar",
+      "href": "https://jalammar.github.io/illustrated-transformer/"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "title": "LoRA",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "title": "PEFT blog",
+      "site": "Hugging Face",
+      "href": "https://huggingface.co/blog/peft"
+    },
+    {
+      "title": "InstructGPT (RLHF)",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "title": "Illustrating RLHF",
+      "site": "Hugging Face",
+      "href": "https://huggingface.co/blog/rlhf"
+    },
+    {
+      "title": "Direct Preference Optimization",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "title": "PagedAttention (vLLM)",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "title": "FlashAttention",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "title": "Retrieval-Augmented Generation",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "title": "SBERT docs",
+      "site": "sbert.net",
+      "href": "https://www.sbert.net"
+    },
+    {
+      "title": "Faiss: the missing manual",
+      "site": "Pinecone",
+      "href": "https://www.pinecone.io/learn/series/faiss/"
+    },
+    {
+      "title": "HNSW",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "title": "Contextual Retrieval",
+      "site": "Anthropic",
+      "href": "https://www.anthropic.com/news/contextual-retrieval"
+    },
+    {
+      "title": "Lost in the Middle",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "title": "Patterns for LLM systems",
+      "site": "Eugene Yan",
+      "href": "https://eugeneyan.com/writing/llm-patterns/"
+    },
+    {
+      "title": "Building Effective Agents",
+      "site": "Anthropic",
+      "href": "https://www.anthropic.com/engineering/building-effective-agents"
+    },
+    {
+      "title": "ReAct",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents",
+      "site": "Lilian Weng",
+      "href": "https://lilianweng.github.io/posts/2023-06-23-agent/"
+    },
+    {
+      "title": "Model Context Protocol docs",
+      "site": "modelcontextprotocol.io",
+      "href": "https://modelcontextprotocol.io"
+    },
+    {
+      "title": "Your AI Product Needs Evals",
+      "site": "Hamel Husain",
+      "href": "https://hamel.dev/blog/posts/evals/"
+    },
+    {
+      "title": "Judging LLM-as-a-Judge",
+      "site": "arXiv",
+      "href": "https://arxiv.org/abs/2306.05685"
+    },
+    {
+      "title": "Evals guide",
+      "site": "OpenAI",
+      "href": "https://platform.openai.com/docs/guides/evals"
+    },
+    {
+      "title": "System Design in a Hurry",
+      "site": "Hello Interview",
+      "href": "https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+    },
+    {
+      "title": "ML System Design in a Hurry",
+      "site": "Hello Interview",
+      "href": "https://www.hellointerview.com/learn/ml-system-design/in-a-hurry/introduction"
+    },
+    {
+      "title": "System Design Primer",
+      "site": "GitHub",
+      "href": "https://github.com/donnemartin/system-design-primer"
+    },
+    {
+      "title": "Designing Data-Intensive Applications",
+      "site": "dataintensive.net",
+      "href": "https://dataintensive.net"
+    },
+    {
+      "title": "Deep Neural Networks for YouTube Recommendations",
+      "site": "Google Research",
+      "href": "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/"
+    },
+    {
+      "title": "Behavioral interview guide",
+      "site": "Tech Interview Handbook",
+      "href": "https://www.techinterviewhandbook.org/behavioral-interview/"
+    },
+    {
+      "title": "Amazon Leadership Principles",
+      "site": "Amazon",
+      "href": "https://www.amazon.jobs/content/en/our-workplace/leadership-principles"
+    },
+    {
+      "title": "Anthropic careers and values",
+      "site": "Anthropic",
+      "href": "https://www.anthropic.com/careers"
+    },
+    {
+      "title": "OpenAI Charter",
+      "site": "OpenAI",
+      "href": "https://openai.com/charter"
+    },
+    {
+      "title": "Pramp peer mocks",
+      "site": "pramp.com",
+      "href": "https://www.pramp.com"
+    },
+    {
+      "title": "interviewing.io",
+      "site": "interviewing.io",
+      "href": "https://interviewing.io"
+    },
+    {
+      "title": "Aced (formerly Exponent)",
+      "site": "aced.io",
+      "href": "https://www.aced.io"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "py",
+      "label": "Python without AI",
+      "short": "Python"
+    },
+    {
+      "id": "dsa",
+      "label": "DSA patterns",
+      "short": "DSA"
+    },
+    {
+      "id": "ml",
+      "label": "ML fundamentals",
+      "short": "ML"
+    },
+    {
+      "id": "dl",
+      "label": "Deep learning",
+      "short": "DL"
+    },
+    {
+      "id": "llm",
+      "label": "Transformers and LLMs",
+      "short": "LLM"
+    },
+    {
+      "id": "rag",
+      "label": "RAG and retrieval",
+      "short": "RAG"
+    },
+    {
+      "id": "agents",
+      "label": "Agents and MCP",
+      "short": "Agents"
+    },
+    {
+      "id": "evals",
+      "label": "Evals",
+      "short": "Evals"
+    },
+    {
+      "id": "design",
+      "label": "System design (ML and general)",
+      "short": "Design"
+    },
+    {
+      "id": "behav",
+      "label": "Behavioral and Pella stories",
+      "short": "Stories"
+    },
+    {
+      "id": "oss",
+      "label": "Open source and portfolio",
+      "short": "OSS"
+    },
+    {
+      "id": "mock",
+      "label": "Mock interviews",
+      "short": "Mock"
+    },
+    {
+      "id": "career",
+      "label": "Resume, referrals, applications",
+      "short": "Career"
+    },
+    {
+      "id": "review",
+      "label": "Review, spaced repetition, buffer",
+      "short": "Review"
+    }
+  ],
+  "weeks": [
+    "Ramp up: Python by hand, arrays, two pointers, what ML is",
+    "Sliding window, linear and logistic regression, micrograd",
+    "Stacks, binary search, metrics (Christmas, lighter)",
+    "Linked lists, probability and stats (New Year, lighter)",
+    "Trees, regularization, tree ensembles, backprop by hand",
+    "Tries, heaps, optimizers, CNN and RNN, portfolio starts",
+    "Backtracking, attention from scratch, design basics",
+    "Graphs, tokenization, fine-tuning, LoRA, RLHF, inference",
+    "1D DP, RAG and retrieval, agents and MCP",
+    "2D DP, intervals, greedy, evals, ML design framework",
+    "Buffer and spaced repetition, first mocks",
+    "ML and system design problems, mocks",
+    "LLM and agent design, LinkedIn, portfolio launch",
+    "Referrals, company-style drills, practice applications",
+    "Application batch 1, mocks",
+    "Buffer, application batch 2, retrospective"
+  ],
+  "days": [
+    {
+      "iso": "2026-12-07",
+      "title": "Kickoff: Python by hand, arrays and hashing",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "py",
+          "text": "Turn off Copilot and AI chat in your editor for prep work. Python tutorial §3–5 (docs.python.org/3/tutorial): type every example by hand (45m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Contains Duplicate, Valid Anagram. Say the approach out loud before typing (45m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-08",
+      "title": "collections module, hashing",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "py",
+          "text": "Counter, defaultdict, deque: write 5 snippets from memory, then check the docs (30m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Two Sum, Group Anagrams (60m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-09",
+      "title": "What ML is, bias and variance",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "StatQuest: A Gentle Introduction to Machine Learning; ISLP Ch 2.1–2.2 bias-variance trade-off (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Top K Frequent Elements: heapq and bucket-sort versions (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-10",
+      "title": "Sorting, heapq, more hashing",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "py",
+          "text": "sorted with key=, lambda, enumerate/zip, slicing, heapq push/pop by hand (30m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Product of Array Except Self, Encode and Decode Strings (60m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-11",
+      "title": "Arrays wrap-up",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Valid Sudoku, Longest Consecutive Sequence (60m)"
+        },
+        {
+          "track": "review",
+          "text": "Spaced repetition (SR): redo Two Sum and Group Anagrams from a blank file (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-12",
+      "title": "Python classes, first ML code, story inventory",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "py",
+          "text": "Classes, dataclasses, generators, type hints; build a tiny LRU class with OrderedDict (1h)"
+        },
+        {
+          "track": "ml",
+          "text": "ISLP Ch 3.1; implement linear regression with numpy gradient descent and plot the loss (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Story inventory: list every Pella, Iowa State and Danske project in one line each, with any numbers you remember (1h)"
+        },
+        {
+          "track": "career",
+          "text": "Create a prep repo with /dsa /ml /stories and a log.md where you note every problem and date (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-13",
+      "title": "Two pointers, ML crash course, metrics hunt",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Valid Palindrome, Two Sum II, 3Sum (1.5h)"
+        },
+        {
+          "track": "ml",
+          "text": "Google ML Crash Course: Linear regression and Loss modules (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Metric hunt list: indexer (data size, latency, accuracy, cost), marketplace (tools, users, teams, time saved). Mark what to look up at work (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint: count problems solved, note what felt hard, adjust next week (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-14",
+      "title": "Two pointers, testing your own code",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Container With Most Water, Trapping Rain Water (60m)"
+        },
+        {
+          "track": "py",
+          "text": "Write pytest or plain assert tests for your 3Sum, including edge cases (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-15",
+      "title": "Linear regression deeper, sliding window",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "ISLP Ch 3.2–3.3 multiple regression, assumptions, interaction terms (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Best Time to Buy and Sell Stock (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-16",
+      "title": "Sliding window",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Longest Substring Without Repeating Characters, Longest Repeating Character Replacement (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: 3Sum (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-17",
+      "title": "Logistic regression by hand",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "ISLP Ch 4.3; derive the sigmoid and the log-loss gradient on paper (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Permutation in String (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-18",
+      "title": "A hard sliding window",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Minimum Window Substring: 45m cap, then read the solution and retype it from memory (60m)"
+        },
+        {
+          "track": "py",
+          "text": "String methods and f-strings drill (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-19",
+      "title": "Logistic regression from scratch, micrograd part 1",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "Logistic regression from scratch in numpy on sklearn's breast cancer dataset; compare to sklearn (1.5h)"
+        },
+        {
+          "track": "dl",
+          "text": "Karpathy micrograd video, first 75 min, coding along by hand (1.5h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft story S1, the custom indexer, in STAR form (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-20",
+      "title": "Stacks begin, micrograd finished",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Sliding Window Maximum, Valid Parentheses, Min Stack (1.5h)"
+        },
+        {
+          "track": "dl",
+          "text": "Finish micrograd: Value class, backward(), a tiny MLP (1.5h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S2, the MCP and tools marketplace (30m)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-21",
+      "title": "Stack",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Evaluate Reverse Polish Notation, Generate Parentheses (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Longest Substring Without Repeating Characters (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-22",
+      "title": "Monotonic stack, classification metrics",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Daily Temperatures, Car Fleet (50m)"
+        },
+        {
+          "track": "ml",
+          "text": "ISLP Ch 4.4 confusion matrix, precision/recall; StatQuest ROC and AUC (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-23",
+      "title": "Binary search template",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Binary Search, Search a 2D Matrix (60m)"
+        },
+        {
+          "track": "py",
+          "text": "bisect module; write the binary search template from memory 3 times (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-24",
+      "title": "Christmas Eve, light",
+      "hours": 0.5,
+      "hoursOverride": 0.5,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "Reread your log and redo Valid Parentheses only"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-25",
+      "title": "Christmas Day, rest",
+      "hours": 0,
+      "hoursOverride": 0,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "Rest day; no prep"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-26",
+      "title": "Holiday weekend, light",
+      "hours": 2,
+      "hoursOverride": 2,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Koko Eating Bananas, Find Minimum in Rotated Sorted Array (1h)"
+        },
+        {
+          "track": "ml",
+          "text": "Metrics cheat sheet by hand: accuracy, precision, recall, F1, AUC, log loss, RMSE, MAE, and when each misleads (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-27",
+      "title": "Holiday weekend, light",
+      "hours": 2,
+      "hoursOverride": 2,
+      "tasks": [
+        {
+          "track": "behav",
+          "text": "Draft S7, a data scientist project; dig through old notebooks for numbers (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint, then SR: Daily Temperatures and Koko (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-28",
+      "title": "Binary search finish, probability",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Search in Rotated Sorted Array, Time Based Key-Value Store (60m)"
+        },
+        {
+          "track": "ml",
+          "text": "Bayes rule and conditional probability: Chip Huyen ML Interviews Book, math chapter (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-29",
+      "title": "Linked lists, distributions",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Reverse Linked List, Merge Two Sorted Lists; draw the pointers on paper (50m)"
+        },
+        {
+          "track": "ml",
+          "text": "Bernoulli, binomial, Gaussian, Poisson; expectation and variance (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-30",
+      "title": "Linked lists",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Linked List Cycle, Reorder List, Remove Nth Node From End of List (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Search in Rotated Sorted Array (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-31",
+      "title": "New Year's Eve, light",
+      "hours": 0.5,
+      "hoursOverride": 0.5,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "Redo Reverse Linked List; skim your stats notes"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-01",
+      "title": "New Year's Day, rest",
+      "hours": 0,
+      "hoursOverride": 0,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "Rest day; no prep"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-02",
+      "title": "Stats for A/B tests, numpy, harder linked lists",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "Hypothesis tests, p-values, confidence intervals, A/B test sample size intuition (1h)"
+        },
+        {
+          "track": "dsa",
+          "text": "Copy List with Random Pointer, Add Two Numbers, Find the Duplicate Number (1.5h)"
+        },
+        {
+          "track": "py",
+          "text": "numpy drills: broadcasting, vectorizing a loop, argsort, matmul (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S3, the agent failure you found and fixed (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-03",
+      "title": "LRU cache, cross-validation, phase 1 test",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "LRU Cache with a dict and a doubly linked list, no OrderedDict (1h)"
+        },
+        {
+          "track": "ml",
+          "text": "ISLP Ch 5 cross-validation and bootstrap (1h)"
+        },
+        {
+          "track": "career",
+          "text": "Rewrite resume bullets using the job plan report's template; list the numbers to fetch at work (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Phase 1 check: 2 random mediums from weeks 1–4 in 50 min, then the Sunday checkpoint (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-04",
+      "title": "Trees, regularization",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Invert Binary Tree, Maximum Depth of Binary Tree, both recursive and BFS (50m)"
+        },
+        {
+          "track": "ml",
+          "text": "StatQuest Regularization Part 1: Ridge (L2); why L1 gives sparse weights (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-05",
+      "title": "Trees, lasso and ridge",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Diameter of Binary Tree, Balanced Binary Tree (50m)"
+        },
+        {
+          "track": "ml",
+          "text": "ISLP Ch 6.2 lasso, ridge, elastic net, feature scaling (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-06",
+      "title": "Trees",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Same Tree, Subtree of Another Tree, Lowest Common Ancestor of a BST (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: LRU Cache from scratch in 25 min (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-07",
+      "title": "Decision trees",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "ISLP Ch 8.1: Gini vs entropy; write a split-finding function by hand (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Binary Tree Level Order Traversal (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-08",
+      "title": "Ensembles",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "ISLP Ch 8.2 bagging, random forests, boosting; StatQuest Gradient Boost Part 1 (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Binary Tree Right Side View (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-09",
+      "title": "Backprop by hand, pick an open source repo",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dl",
+          "text": "Backprop by hand on paper for a 2-layer MLP using CS231n's optimization-2 notes; check it with micrograd (1.5h)"
+        },
+        {
+          "track": "dl",
+          "text": "3Blue1Brown Deep Learning ch 1 and ch 3 (45m)"
+        },
+        {
+          "track": "oss",
+          "text": "Pick 1–2 repos from the open source list; clone, run the tests, read CONTRIBUTING (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S4, winning over non-technical teams (45m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-10",
+      "title": "BST problems, boosting, claim an issue",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Count Good Nodes in Binary Tree, Validate BST, Kth Smallest Element in a BST (1.5h)"
+        },
+        {
+          "track": "ml",
+          "text": "StatQuest XGBoost Part 1; when trees beat neural nets on tabular data (1h)"
+        },
+        {
+          "track": "oss",
+          "text": "Read 5 good first issues and comment to claim one (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-11",
+      "title": "Tree construction, optimizers",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Construct Binary Tree from Preorder and Inorder Traversal (50m)"
+        },
+        {
+          "track": "dl",
+          "text": "SGD, momentum, RMSProp, Adam: d2l.ai optimization chapter; write the update rules from memory (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-12",
+      "title": "Tries, normalization",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Implement Trie, Design Add and Search Words Data Structure (50m)"
+        },
+        {
+          "track": "dl",
+          "text": "Initialization, batch norm vs layer norm, dropout: why each exists (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-13",
+      "title": "Heaps",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Kth Largest Element in a Stream, Last Stone Weight, K Closest Points to Origin (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Validate BST, Level Order Traversal (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-14",
+      "title": "CNN basics",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dl",
+          "text": "d2l.ai CNN chapter: convolution, padding, stride, pooling; compute output shapes by hand (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Kth Largest Element in an Array with quickselect (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-15",
+      "title": "RNN and LSTM basics",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dl",
+          "text": "RNNs, vanishing gradients, LSTM gates; tie it to your SageMaker LSTM sentiment project (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Task Scheduler (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-16",
+      "title": "Hard trees, makemore, portfolio kickoff",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Binary Tree Maximum Path Sum, Serialize and Deserialize Binary Tree (1.5h)"
+        },
+        {
+          "track": "dl",
+          "text": "Karpathy makemore part 1, the bigram model, coding along (1.5h)"
+        },
+        {
+          "track": "oss",
+          "text": "Portfolio kickoff: write the README spec for json-agent-index (scope, MCP tools, eval plan) (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-17",
+      "title": "Trie and heap hards, streaming JSON index",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Word Search II, Find Median from Data Stream, Design Twitter (1.5h)"
+        },
+        {
+          "track": "oss",
+          "text": "Portfolio: streaming JSON parser (ijson) plus a path index over a 1 GB sample file (1.5h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S5, a disagreement (30m)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-18",
+      "title": "Backtracking, transformers intro",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Subsets, Combination Sum (50m)"
+        },
+        {
+          "track": "llm",
+          "text": "3Blue1Brown ch 5: Transformers, the tech behind LLMs (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-19",
+      "title": "Backtracking, attention",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Permutations, Subsets II (50m)"
+        },
+        {
+          "track": "llm",
+          "text": "3Blue1Brown ch 6: Attention step by step; write the Q, K, V shapes for one head on paper (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-20",
+      "title": "Read the transformer",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "The Illustrated Transformer (Jay Alammar), then Attention Is All You Need §3 (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Implement Trie in 15 min (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-21",
+      "title": "Backtracking, system design basics",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Combination Sum II, Word Search (50m)"
+        },
+        {
+          "track": "design",
+          "text": "Hello Interview System Design in a Hurry: introduction and core concepts (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-22",
+      "title": "Backtracking, design building blocks",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Palindrome Partitioning, Letter Combinations of a Phone Number (50m)"
+        },
+        {
+          "track": "design",
+          "text": "Hello Interview: key technologies (databases, caches, queues, blob storage) (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-23",
+      "title": "Build GPT part 1, attention from memory",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "Karpathy Let's build GPT, first hour: data, bigram, self-attention; code by hand (2h)"
+        },
+        {
+          "track": "llm",
+          "text": "Write scaled dot-product and multi-head attention in numpy from memory; test the shapes (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S6, a tight deadline with an unclear spec (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-24",
+      "title": "Build GPT part 2, N-Queens, first contribution",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "Let's build GPT, rest: blocks, residuals, layernorm, training (1.5h)"
+        },
+        {
+          "track": "dsa",
+          "text": "N-Queens (1h)"
+        },
+        {
+          "track": "oss",
+          "text": "Contribution #1: work on your claimed issue (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-25",
+      "title": "Graphs, tokenization",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Number of Islands, Max Area of Island (50m)"
+        },
+        {
+          "track": "llm",
+          "text": "Karpathy Let's build the GPT Tokenizer, first 45 min: BPE (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-26",
+      "title": "Graph BFS, pretraining",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Clone Graph, Rotting Oranges (50m)"
+        },
+        {
+          "track": "llm",
+          "text": "Karpathy Intro to Large Language Models talk, first half: pretraining, data, scaling (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-27",
+      "title": "Graph DFS",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Pacific Atlantic Water Flow, Surrounded Regions (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Combination Sum, Subsets (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-28",
+      "title": "Fine-tuning and LoRA, topological sort",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "Fine-tuning vs prompting vs RAG; LoRA paper abstract and §4; Hugging Face PEFT blog (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Course Schedule (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-29",
+      "title": "RLHF and DPO",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "InstructGPT §3 and the Hugging Face RLHF blog; DPO paper abstract and intuition (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Course Schedule II (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-30",
+      "title": "Inference: KV cache, quantization, union-find",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "KV cache memory math, PagedAttention §1–3, FlashAttention abstract, batching, speculative decoding (1.5h)"
+        },
+        {
+          "track": "llm",
+          "text": "Quantization: int8/int4 and the QLoRA idea; compute the memory for a 7B model at fp16, int8 and int4 (45m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Graph Valid Tree, Number of Connected Components, Redundant Connection with union-find (1.5h)"
+        },
+        {
+          "track": "llm",
+          "text": "Write a one-page LLM cheat sheet (15m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-01-31",
+      "title": "Word Ladder, Dijkstra, hybrid search",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Word Ladder, Network Delay Time with Dijkstra (1.5h)"
+        },
+        {
+          "track": "oss",
+          "text": "Portfolio: hybrid search (BM25 plus embeddings) over JSON paths (1.5h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S8, intern to promotion and learning fast (30m)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-01",
+      "title": "1D DP, RAG basics",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Climbing Stairs, Min Cost Climbing Stairs, House Robber (50m)"
+        },
+        {
+          "track": "rag",
+          "text": "RAG paper abstract and §2; Eugene Yan's LLM patterns, RAG section (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-02",
+      "title": "1D DP, embeddings",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "House Robber II, Longest Palindromic Substring (50m)"
+        },
+        {
+          "track": "rag",
+          "text": "SBERT docs: bi-encoders vs cross-encoders, cosine vs dot product (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-03",
+      "title": "Vector indexes",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "rag",
+          "text": "Pinecone FAISS series: IVF, PQ, HNSW; skim the HNSW paper (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Number of Islands, Course Schedule (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-04",
+      "title": "1D DP, chunking and hybrid search",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Decode Ways, Coin Change (50m)"
+        },
+        {
+          "track": "rag",
+          "text": "Chunking strategies; Anthropic Contextual Retrieval (BM25 plus embeddings plus reranking); Lost in the Middle abstract (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-05",
+      "title": "1D DP, agent patterns",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Maximum Product Subarray, Word Break (50m)"
+        },
+        {
+          "track": "agents",
+          "text": "Anthropic Building Effective Agents: workflows vs agents and the five patterns (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-06",
+      "title": "Agents, MCP hands-on, your indexer write-up",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "agents",
+          "text": "ReAct paper §1–3; Lilian Weng's agents post on planning, memory and tools (1.5h)"
+        },
+        {
+          "track": "agents",
+          "text": "MCP docs: architecture, tools, resources, prompts, transports; build a toy MCP server with the Python SDK (1.5h)"
+        },
+        {
+          "track": "rag",
+          "text": "One-page doc: your Pella indexer vs standard chunk-and-embed RAG, and why yours wins on huge JSON (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-07",
+      "title": "1D DP finish, MCP tools in the portfolio",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Longest Increasing Subsequence, Partition Equal Subset Sum (1.5h)"
+        },
+        {
+          "track": "oss",
+          "text": "Portfolio: expose the index as MCP tools (search_paths, get_node, aggregate) (1.5h)"
+        },
+        {
+          "track": "agents",
+          "text": "Failure modes list (loops, tool errors, context overflow, prompt injection, permission creep), each mapped to a fix you used at Pella (30m)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-08",
+      "title": "2D DP, why evals matter",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Unique Paths, Longest Common Subsequence (50m)"
+        },
+        {
+          "track": "evals",
+          "text": "Hamel Husain: Your AI Product Needs Evals (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-09",
+      "title": "2D DP, LLM-as-judge",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Coin Change II, Target Sum (50m)"
+        },
+        {
+          "track": "evals",
+          "text": "Judging LLM-as-a-Judge: the method and its biases (position, verbosity, self-preference) (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-10",
+      "title": "Edit distance, offline vs online evals",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Edit Distance (40m)"
+        },
+        {
+          "track": "evals",
+          "text": "Golden sets, regression suites, A/B tests, traces; OpenAI evals guide (30m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Coin Change, Word Break (20m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-11",
+      "title": "Intervals, ML design framework",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Insert Interval, Merge Intervals, Non-overlapping Intervals (50m)"
+        },
+        {
+          "track": "design",
+          "text": "Hello Interview ML System Design in a Hurry: the framework (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-12",
+      "title": "Intervals and greedy, a classic recsys paper",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Meeting Rooms II, Maximum Subarray, Jump Game (50m)"
+        },
+        {
+          "track": "design",
+          "text": "Deep Neural Networks for YouTube Recommendations: candidate generation and ranking (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-13",
+      "title": "Build your eval harness",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "evals",
+          "text": "Portfolio: a 50-question golden set over your sample JSON, scored by exact match and an LLM judge; naive RAG vs your index (2h)"
+        },
+        {
+          "track": "evals",
+          "text": "inspect_ai or deepeval quickstart; port 10 of your cases (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Draft S9 (mentoring or TA work) and S10 (frugality or cost cutting) (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-14",
+      "title": "Greedy, first timed ML design",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Gas Station, Hand of Straights, Partition Labels, Jump Game II (1.5h)"
+        },
+        {
+          "track": "design",
+          "text": "ML design #1, timed on paper for 45 min: design a RAG enterprise search assistant; compare against your notes (1.5h)"
+        },
+        {
+          "track": "behav",
+          "text": "Fill the story-bank mapping for all 10 stories (30m)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-15",
+      "title": "Buffer: catch up",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "Finish anything not done from weeks 1–10 (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Trapping Rain Water, Minimum Window Substring (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-16",
+      "title": "Buffer: spaced repetition",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "SR: LRU Cache, Merge k Sorted Lists, Word Search (60m)"
+        },
+        {
+          "track": "ml",
+          "text": "Explain bias-variance, regularization and metrics out loud in 2 min each (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-17",
+      "title": "System design practice",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "URL shortener, timed 40 min with the Hello Interview breakdown, then review (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-18",
+      "title": "LLM flash review",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "Write answers to 10 self-quiz questions: attention, KV cache, LoRA, DPO, quantization (50m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: Coin Change II, Edit Distance (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-19",
+      "title": "Anthropic-style progressive coding",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "In 75 min with tests: an in-memory key-value store with TTL, then add transactions (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-20",
+      "title": "First mocks",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #1, coding: Pramp peer session (1h)"
+        },
+        {
+          "track": "design",
+          "text": "System design: rate limiter (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Say all 10 stories out loud, record them, and cut each to 2 minutes (1.5h)"
+        },
+        {
+          "track": "review",
+          "text": "Note mock feedback in your log (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-21",
+      "title": "Behavioral mock, write up the portfolio",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #2, behavioral with a friend on Amazon Leadership Principle questions (1h)"
+        },
+        {
+          "track": "oss",
+          "text": "Portfolio: README results table and a draft blog post (1.5h)"
+        },
+        {
+          "track": "dsa",
+          "text": "Timed: 2 mediums in 45 min (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-22",
+      "title": "ML design: feed ranking",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "News feed ranking: labels, features, two-tower retrieval, ranker, metrics (60m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Min Cost to Connect All Points (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-23",
+      "title": "Replication",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "DDIA ch 5 replication: leader/follower, leaderless, lag (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Cheapest Flights Within K Stops (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-24",
+      "title": "ML design: harmful content",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "Harmful content detection: class imbalance, labeling, precision at high recall (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: 2 graph problems from your log (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-25",
+      "title": "Partitioning",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "DDIA ch 6 partitioning; consistent hashing (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "Longest Increasing Path in a Matrix (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-26",
+      "title": "System design: news feed",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "Twitter-style timeline, timed 40 min, with fan-out on write vs read (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-27",
+      "title": "ML design mock, agent design, resume",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #3, ML system design: Aced (formerly Exponent) peer mock or interviewing.io (1h)"
+        },
+        {
+          "track": "design",
+          "text": "Customer-support LLM agent with tools, guardrails and evals (1.5h)"
+        },
+        {
+          "track": "career",
+          "text": "Final resume draft with real Pella numbers; ask a senior friend to review it (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Log mock feedback (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-02-28",
+      "title": "Coding mock, contribution #2",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #4, coding on Pramp (1h)"
+        },
+        {
+          "track": "oss",
+          "text": "Contribution #2: open a PR (1.5h)"
+        },
+        {
+          "track": "dsa",
+          "text": "Swim in Rising Water, Reconstruct Itinerary (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-01",
+      "title": "LLM serving design",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "A scalable LLM serving system: batching, KV cache, autoscaling, cost per token (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: 1 DP and 1 tree problem (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-02",
+      "title": "Chat system design",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "Chat system: WebSockets, fan-out, storage, presence (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-03",
+      "title": "Your signature design question",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "Agent platform: your MCP marketplace generalized (registry, auth, sandboxing, observability, evals) (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-04",
+      "title": "ML breadth quiz",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "ml",
+          "text": "Amazon-style breadth: 30 rapid questions from Chip Huyen's ML Interviews Book; mark misses and review them (60m)"
+        },
+        {
+          "track": "dsa",
+          "text": "1 medium from a company tag (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-05",
+      "title": "From-scratch coding (Microsoft style)",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "k-means and beam search in plain Python in 60 min (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-06",
+      "title": "Design mock, LinkedIn, values mock",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #5, system design on interviewing.io or Aced (1h)"
+        },
+        {
+          "track": "career",
+          "text": "LinkedIn refresh: new About (agents, MCP, indexer), featured portfolio repo and blog post (1h)"
+        },
+        {
+          "track": "mock",
+          "text": "Mock #6, behavioral: Googleyness plus Anthropic and OpenAI mission questions with a peer (1h)"
+        },
+        {
+          "track": "dsa",
+          "text": "Timed: 2 mediums (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-07",
+      "title": "Publish the portfolio, map referrals",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "oss",
+          "text": "Publish portfolio v1 and the blog post; share them on LinkedIn and X (1.5h)"
+        },
+        {
+          "track": "career",
+          "text": "Referral map: 2–3 people per target company from Iowa State, VIT, Danske and your lab (1.5h)"
+        },
+        {
+          "track": "review",
+          "text": "SR set and Sunday checkpoint (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-08",
+      "title": "Referral outreach, Google-tagged problems",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "career",
+          "text": "Send 5 referral messages using the template on this page (30m)"
+        },
+        {
+          "track": "dsa",
+          "text": "2 Google-tagged mediums (60m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-09",
+      "title": "Meta-style coding, more outreach",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "2 Meta-tagged mediums, plus practice extending an existing codebase AI-assisted style (60m)"
+        },
+        {
+          "track": "career",
+          "text": "Send 5 more referral messages (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-10",
+      "title": "Transformer from scratch, timed",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "llm",
+          "text": "In 60 min, implement one attention block and a training step in PyTorch, NVIDIA/Microsoft style (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-11",
+      "title": "Leadership Principles drill",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "behav",
+          "text": "Map a story to each of the 16 LPs, with a second layer for 'what did you do beyond your job?' (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-12",
+      "title": "Progressive coding #2",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "A banking system built in levels, in 75 min with tests (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-13",
+      "title": "Paid mock, practice applications",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #7, coding on interviewing.io with a FAANG interviewer (1h)"
+        },
+        {
+          "track": "mock",
+          "text": "Mock #8, ML design with a peer (1h)"
+        },
+        {
+          "track": "career",
+          "text": "Apply to 4–6 practice companies (1.5h)"
+        },
+        {
+          "track": "review",
+          "text": "Log feedback (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-14",
+      "title": "Mini-loop, finalize batch 1",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #9, a mini loop with a peer: coding plus behavioral (2h)"
+        },
+        {
+          "track": "career",
+          "text": "Finalize the target list and job IDs for batch 1 (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-15",
+      "title": "Applications batch 1: Big Tech",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "career",
+          "text": "Apply to Google, Microsoft and Amazon, with referrals where you have them (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: 1 problem (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-16",
+      "title": "Applications batch 1: the labs",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "career",
+          "text": "Anthropic and OpenAI: write your 200–400 word 'why us' yourself first, then apply (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-17",
+      "title": "Culture round prep",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "behav",
+          "text": "Read Anthropic's values on its careers page and the OpenAI Charter; write your own view on AI risks and benefits (50m)"
+        },
+        {
+          "track": "dsa",
+          "text": "1 timed medium (40m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-18",
+      "title": "Redo your weakest design",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "Redo the design problem you did worst on in mocks, timed (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-19",
+      "title": "Hard SR set",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "Median of Two Sorted Arrays, Largest Rectangle in Histogram (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-20",
+      "title": "Mocks, applications batch 1 continued",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #10, ML/LLM design on Aced or interviewing.io (1h)"
+        },
+        {
+          "track": "mock",
+          "text": "Mock #11, coding with a peer (1h)"
+        },
+        {
+          "track": "career",
+          "text": "Apply to Meta, Databricks, NVIDIA and Apple (1.5h)"
+        },
+        {
+          "track": "review",
+          "text": "Log feedback (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-21",
+      "title": "Recorded behavioral, tracking",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #12, behavioral, recorded and reviewed (1h)"
+        },
+        {
+          "track": "career",
+          "text": "Update the application tracker; send follow-ups (1h)"
+        },
+        {
+          "track": "review",
+          "text": "SR (1h)"
+        },
+        {
+          "track": "review",
+          "text": "Sunday checkpoint (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-22",
+      "title": "Buffer: catch up",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "Finish anything not done; SR on your weakest pattern (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-23",
+      "title": "Applications batch 2",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "career",
+          "text": "Apply to the remaining targets (Salesforce and others) (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: 1 problem (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-24",
+      "title": "Light design review",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "design",
+          "text": "Reread your design notes and the one-page frameworks (60m)"
+        },
+        {
+          "track": "review",
+          "text": "SR: 1 problem (30m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-25",
+      "title": "Recruiter call prep",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "behav",
+          "text": "60-second pitch, H-1B transfer questions, comp expectations from the job plan report (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-26",
+      "title": "Timed coding",
+      "hours": 1.5,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "dsa",
+          "text": "2 timed mediums (90m)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-27",
+      "title": "Final full mock",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "mock",
+          "text": "Mock #13, a final full loop: coding plus ML design (2h)"
+        },
+        {
+          "track": "review",
+          "text": "Gap list from all mocks, turned into a maintenance plan for interview season (1h)"
+        },
+        {
+          "track": "oss",
+          "text": "Respond to PR reviews (1h)"
+        }
+      ]
+    },
+    {
+      "iso": "2027-03-28",
+      "title": "Retrospective",
+      "hours": 4,
+      "hoursOverride": null,
+      "tasks": [
+        {
+          "track": "review",
+          "text": "16-week retrospective; set a daily 45-min maintenance routine for the interview season (2h)"
+        },
+        {
+          "track": "career",
+          "text": "Schedule screens as recruiters reply (1h)"
+        },
+        {
+          "track": "behav",
+          "text": "Final polish on your stories (1h)"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "py": [
+      "Lists, dicts, sets, tuples and their big-O",
+      "Comprehensions and generators",
+      "collections: Counter, defaultdict, deque, OrderedDict",
+      "heapq and bisect",
+      "sorted with key, lambda, enumerate, zip",
+      "Classes, dataclasses, dunder methods",
+      "Type hints and docstrings",
+      "Writing tests with pytest and asserts",
+      "numpy: broadcasting, vectorization, indexing",
+      "Reading tracebacks and debugging without AI"
+    ],
+    "dsa": [
+      "Arrays and hashing",
+      "Two pointers",
+      "Sliding window",
+      "Stack and monotonic stack",
+      "Binary search (on arrays and on the answer)",
+      "Linked lists",
+      "Trees: DFS, BFS, BST",
+      "Tries",
+      "Heaps and top-k",
+      "Backtracking",
+      "Graphs: BFS, DFS, topological sort, union-find, Dijkstra",
+      "1D and 2D dynamic programming",
+      "Intervals",
+      "Greedy",
+      "Spaced repetition at +1, +3, +7 and +21 days",
+      "Progressive multi-part coding with tests"
+    ],
+    "ml": [
+      "Bias-variance trade-off",
+      "Overfitting and cross-validation",
+      "L1 vs L2 regularization",
+      "Linear regression and its assumptions",
+      "Logistic regression and log loss gradient",
+      "Decision trees: Gini, entropy",
+      "Bagging, random forests, gradient boosting, XGBoost",
+      "Metrics: precision, recall, F1, ROC-AUC, PR-AUC, RMSE",
+      "Class imbalance handling",
+      "Probability: Bayes, distributions, expectation",
+      "Hypothesis testing, p-values, confidence intervals",
+      "A/B testing and sample size",
+      "k-means and kNN from scratch"
+    ],
+    "dl": [
+      "Backprop by hand and the chain rule",
+      "Activation functions",
+      "Loss functions: cross-entropy, MSE",
+      "Optimizers: SGD, momentum, RMSProp, Adam",
+      "Initialization, batch norm, layer norm, dropout",
+      "CNNs: convolution, stride, padding, pooling",
+      "RNNs, LSTMs, vanishing gradients",
+      "Training debugging (Karpathy's recipe)"
+    ],
+    "llm": [
+      "Self-attention and multi-head attention from scratch",
+      "Positional encodings",
+      "Transformer block: residuals, layernorm, MLP",
+      "Tokenization and BPE",
+      "Pretraining objective and scaling",
+      "Fine-tuning vs prompting vs RAG",
+      "LoRA and QLoRA",
+      "RLHF and reward models",
+      "DPO",
+      "KV cache and its memory math",
+      "Batching, PagedAttention, FlashAttention",
+      "Quantization: int8, int4",
+      "Decoding: greedy, beam, top-k, top-p, temperature"
+    ],
+    "rag": [
+      "Embeddings: bi-encoders vs cross-encoders",
+      "Cosine vs dot-product similarity",
+      "Vector indexes: flat, IVF, PQ, HNSW",
+      "Chunking strategies",
+      "Hybrid search: BM25 plus embeddings",
+      "Reranking",
+      "Contextual retrieval",
+      "Long-context limits (lost in the middle)",
+      "Retrieval metrics: recall@k, MRR, nDCG",
+      "Your indexer vs chunk-and-embed RAG on huge JSON"
+    ],
+    "agents": [
+      "Workflows vs agents",
+      "Tool use and function calling",
+      "ReAct and planning",
+      "Memory: short-term, long-term",
+      "MCP: tools, resources, prompts, transports",
+      "Multi-agent orchestration",
+      "Failure modes: loops, tool errors, context overflow",
+      "Prompt injection and permissions",
+      "Observability and cost control"
+    ],
+    "evals": [
+      "Golden datasets",
+      "Offline vs online evals",
+      "Regression suites on prompt and tool changes",
+      "LLM-as-judge and its biases",
+      "Human labeling and agreement",
+      "Traces and error analysis",
+      "A/B tests and staged rollouts",
+      "Building an eval harness end to end"
+    ],
+    "design": [
+      "Requirements, estimates, API, data model",
+      "Caching, queues, load balancing",
+      "Replication and partitioning",
+      "Consistent hashing",
+      "Rate limiter",
+      "URL shortener",
+      "News feed",
+      "Chat system",
+      "ML design framework: problem, labels, features, model, evals, serving",
+      "Recommendations: two-tower retrieval and ranking",
+      "Harmful content detection",
+      "RAG enterprise search",
+      "LLM serving system",
+      "Agent platform (your marketplace)"
+    ],
+    "behav": [
+      "STAR structure, 2 minutes per story",
+      "10 Pella and earlier stories drafted",
+      "Metrics pulled for each story",
+      "Amazon's 16 Leadership Principles mapped",
+      "Googleyness: ambiguity, collaboration, humility",
+      "Anthropic culture and AI safety views",
+      "OpenAI mission questions",
+      "'Why this company' answers",
+      "Failure and conflict stories with a second layer"
+    ],
+    "oss": [
+      "Repo picked, tests running locally",
+      "Issue claimed",
+      "Contribution #1",
+      "Contribution #2 PR opened",
+      "Portfolio spec written",
+      "Streaming JSON path index",
+      "Hybrid search",
+      "MCP tools",
+      "Eval harness and results table",
+      "Blog post published"
+    ],
+    "mock": [
+      "Coding mocks (Pramp, interviewing.io)",
+      "ML design mocks",
+      "System design mocks",
+      "Behavioral mocks",
+      "Full mini-loop",
+      "Feedback logged after each mock"
+    ],
+    "career": [
+      "Resume rewritten with numbers",
+      "LinkedIn About and featured items refreshed",
+      "Referral map built",
+      "10 referral messages sent",
+      "Practice applications sent",
+      "Batch 1 sent",
+      "Batch 2 sent"
+    ],
+    "review": [
+      "Sunday checkpoint each week",
+      "Buffer weeks used for catch-up",
+      "Daily SR warm-up",
+      "Retrospective done"
+    ]
+  }
+}
